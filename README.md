@@ -28,14 +28,7 @@ Screw force at full tilt	below 1 N
 
 The last number looks odd at first, but at full tilt the centre of mass is almost directly above the hinges. The screws have very little left to carry.
 
-We also checked the screw force by hand with a static calculation:
 
-Time (s)	Hand calculation (N per screw)	visualNastran (N per screw)
-0	54.3	55
-2	34.1	about 34
-3	12.3	about 12
-
-Press Run to start it. It won't stop by itself, so stop it after 5 s. You will see a warning that an applied force depends on a constraint force. That is the load-sharing formula on the right screw, and you can ignore it.
 
 Ball-feed pusher
 
